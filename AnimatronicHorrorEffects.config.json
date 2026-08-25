@@ -1,0 +1,39 @@
+{
+    "settings": {
+        "enableRain": true,
+        "enableBloodText": true,
+        "enableBloodFont": false,
+        "enableCrtEffect": true,
+        "enableVhsFilter": true,
+        "enableScreenJitter": true,
+        "enableTvNoise": true,
+        "enableWarningTexts": true,
+        "enableHoverSound": true,
+        "enableHeartbeat": true,
+        "enableShadowEntity": true,
+        "enableCorruptedText": true,
+        "enableBloodSplatter": true,
+        "enableJumpscares": true,
+        "enableClickGlitches": true,
+        "enableCursorTrail": true,
+        "enableAudio": true,
+        "volume": 0.4,
+        "textColor": "#ff3333",
+        "jumpscareFrequency": 20000,
+        "jumpscareImgUrl": "",
+        "jumpscareAudioUrl": "https://www.soundjay.com/human/screaming-01.mp3"
+    },
+    "config": {
+        "enableRain": true,
+        "enableBloodText": true,
+        "enableJumpscares": true,
+        "enableClickGlitches": true,
+        "enableCursorTrail": true,
+        "enableAudio": true,
+        "volume": 0.5,
+        "textColor": "#ff3333",
+        "jumpscareFrequency": 20000,
+        "jumpscareImgUrl": "",
+        "jumpscareAudioUrl": "https://www.soundjay.com/human/screaming-01.mp3"
+    }
+}
