@@ -1,6 +1,6 @@
 /**
  * @name AnimatronicHorrorEffects
- * @author NullCryptid-nft
+ * @author nullcryptid_15798
  * @description Ultimate FNAF/Horror overhaul with Hallucinations, Override System Jammer, and Oxygen Safe Room.
  * @version 3.3.0
  */
@@ -174,7 +174,6 @@ class AnimatronicHorrorEffects {
     }
   }
 
-  /* 1. HALUCINÁCIE & FALOŠNÉ POPLACHY */
   setupHallucinations() {
     this.hallucinationOverlay = document.createElement('div');
     this.hallucinationOverlay.style.cssText = `
@@ -222,7 +221,6 @@ class AnimatronicHorrorEffects {
     }, 1800);
   }
 
-  /* 2. SPOLOČNÁ RUŠIČKA A EMERGENCY OVERRIDE */
   setupJammerSystem() {
     this.jammerPanel = document.createElement('div');
     this.jammerPanel.style.cssText = `
@@ -290,7 +288,6 @@ class AnimatronicHorrorEffects {
     }
   }
 
-  /* 3. SPOLOČNÝ ÚKRYT & KYSLÍKOVÁ PANIKA */
   setupSafeRoom() {
     this.safeRoomPanel = document.createElement('div');
     this.safeRoomPanel.style.cssText = `
